@@ -1,0 +1,17 @@
+name: PearClicker
+options:
+  deploymentTarget:
+    iOS: '17.0'
+targets:
+  PearClicker:
+    type: application
+    platform: iOS
+    sources: [PearClicker]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pear.clicker
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Pear Clicker
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: '1'
+        SWIFT_VERSION: '5.0'
