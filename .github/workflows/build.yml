@@ -25,7 +25,8 @@ jobs:
             -scheme PearClicker \
             -configuration Release \
             -sdk iphoneos \
-            -derivedData build \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             build
@@ -41,3 +42,4 @@ jobs:
         with:
           name: PearClicker-IPA
           path: PearClicker.ipa
+          if-no-files-found: error
